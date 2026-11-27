@@ -3,7 +3,7 @@
 ![counter](https://komarev.com/ghpvc/?username=meilodic&color=grey&label=⠀notes⠀)![kitty](https://watermelon.crd.co/assets/images/gallery05/83538bbc.gif?v=14238bdb)
 
 <details>
-   <summary>    ⠀⠀ ⠀⠀   ⠀⠀$\color{#F5233F}\large{\text{♬⠀info}}$ </summary>
+   <summary>    ⠀⠀ ⠀⠀   ⠀⠀ $\color{#F5233F}\large{\text{♬⠀info}}$ </summary>
    —⠀<i>whisper</i>2int
    <br>
    —⠀c+h $\color{#F5233F}{\text{encouraged}}$, i love sitting with people ♡
@@ -22,4 +22,4 @@ sign my $\color{#F5233F}\large{\text{atabook}}$ if you'd like⠀[(>⩊< マ](htt
 ![blink3](https://wilardo.crd.co/assets/images/gallery01/49fa6e1e_original.gif?v=f38baa4b)
 ![blink4](https://watermelon.crd.co/assets/images/gallery22/0d2afc31.gif?v=14238bdb)
 <br>
-   ⠀⠀ ⠀⠀   ⠀⠀<sub>![angr](https://twst.ju.mp/assets/images/gallery01/b35f9525.gif?v=efb2b9ff) $\color{#F5233F}\large{\text{do not copy}}$ my links or skins</sub>
+   ⠀⠀ ⠀⠀   ⠀<sub>![angr](https://twst.ju.mp/assets/images/gallery01/b35f9525.gif?v=efb2b9ff) $\color{#F5233F}\large{\text{do not copy}}$ my links or skins</sub>
