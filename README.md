@@ -3,7 +3,7 @@
 ![counter](https://komarev.com/ghpvc/?username=meilodic&color=grey&label=⠀notes⠀)![kitty](https://watermelon.crd.co/assets/images/gallery05/83538bbc.gif?v=14238bdb)
 
 <details>
-   <summary> $\color{#F5233F}\large{\text{♬⠀info}}$ </summary>
+   <summary>    ⠀⠀ ⠀⠀   ⠀⠀$\color{#F5233F}\large{\text{♬⠀info}}$ </summary>
    —⠀<i>whisper</i>2int
    <br>
    —⠀c+h $\color{#F5233F}{\text{encouraged}}$, i love sitting with people ♡
