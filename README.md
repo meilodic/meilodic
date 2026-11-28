@@ -6,9 +6,9 @@
 
 <details>
    <summary>⠀⠀⠀⠀⠀⠀⠀ $\color{#F5233F}\large{\text{♬⠀info}}$ </summary>
-  ⠀   ⠀ $\color{grey}{\text{︶︶︶︶︶︶︶︶}}$
+  ⠀   ⠀ ⠀⠀ $\color{grey}{\text{︶︶︶︶︶︶︶︶︶}}$
    <br>
-     ⠀   ⠀⠀ ⠀⠀     ⠀   <i>whisper</i>2int
+   ⠀⠀⠀⠀⠀⠀⠀⠀<i>whisper</i>2int
    <br>
      ⠀   ⠀⠀ ⠀⠀   c+h $\color{#F5233F}{\text{encouraged}}$ ♡
    <br>
@@ -20,8 +20,9 @@
 </details>
 
 <img src="https://files.catbox.moe/7e0dj8.gif" width="250" height="70" >
-     ⠀   ⠀⠀ ⠀⠀     ⠀   ⡞⠳⣄⣀⣠⠞⢷
 
-⠀⠀⠀⠀⠀sign my [atabook](https://meilodic.atabook.org/)⠀![bow](https://wilardo.crd.co/assets/images/gallery02/e4f0ac29_original.gif?v=f38baa4b)
+  ⠀   ⠀ ⠀⠀ $\color{grey}{\text{︶︶︶︶︶︶︶︶︶}}$
 <br>
-   ⠀<sub>![angr](https://twst.ju.mp/assets/images/gallery01/b35f9525.gif?v=efb2b9ff)⠀ $\color{#F5233F}\large{\text{do not copy}}$ my links or skins</sub>
+⠀⠀⠀⠀⠀⠀sign my [atabook](https://meilodic.atabook.org/)⠀![bow](https://wilardo.crd.co/assets/images/gallery02/e4f0ac29_original.gif?v=f38baa4b)
+<br>
+   ⠀⠀<sub>![angr](https://twst.ju.mp/assets/images/gallery01/b35f9525.gif?v=efb2b9ff)⠀ $\color{#F5233F}\large{\text{do not copy}}$ my links or skins</sub>
