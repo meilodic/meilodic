@@ -6,7 +6,7 @@
 
 <details>
    <summary>⠀⠀⠀⠀⠀⠀⠀ $\color{#F5233F}\large{\text{♬⠀info}}$ </summary>
-  ⠀   ⠀ $\color{grey}{\text{・・・・・・・・・・・・}}$
+  ⠀   ⠀ $\color{grey}{\text{︶︶︶︶︶︶︶︶}}$
    <br>
      ⠀   ⠀⠀ ⠀⠀     ⠀   <i>whisper</i>2int
    <br>
