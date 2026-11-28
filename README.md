@@ -16,7 +16,7 @@
    <br>
    i use the block button for its $\color{#F5233F}{\text{purpose}}$
 
-   ⠀<sub>making a better intro later maybe (^﹏^)</sub>
+ ⠀<sub>making a better intro later maybe (^﹏^)</sub>
 </details>
 
 <img src="https://files.catbox.moe/7e0dj8.gif" width="250" height="70" >
