@@ -21,6 +21,6 @@
 
 <img src="https://files.catbox.moe/7e0dj8.gif" width="250" height="70" >
 
-  ⠀  sign my [atabook](https://meilodic.atabook.org/) if you'd like 
-
+⠀⠀⠀⠀⠀sign my [atabook](https://meilodic.atabook.org/)⠀![bow](https://wilardo.crd.co/assets/images/gallery02/e4f0ac29_original.gif?v=f38baa4b)
+<br>
    ⠀⠀ <sub>![angr](https://twst.ju.mp/assets/images/gallery01/b35f9525.gif?v=efb2b9ff) $\color{#F5233F}\large{\text{do not copy}}$ my links or skins</sub>
