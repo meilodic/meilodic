@@ -12,7 +12,7 @@
    <br>
      ⠀   ⠀⠀ ⠀⠀   c+h $\color{#F5233F}{\text{encouraged}}$ ♡
    <br>
-     ⠀   ⠀⠀ ⠀⠀    likely to be <i>offtab</i>
+     ⠀   ⠀⠀ ⠀⠀    likely to be offtab or <i>afk</i>
    <br>
    i use the block button for its $\color{#F5233F}{\text{purpose}}$
 
