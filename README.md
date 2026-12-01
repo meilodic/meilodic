@@ -19,7 +19,7 @@
  ⠀<sub> $\color{grey}{\text{making a better intro later maybe⠀(">﹏<)}}$ </sub>
 </details>
 
-<img src="https://files.catbox.moe/7e0dj8.gif" width="250" height="70" >
+<img src="https://files.catbox.moe/7e0dj8.gif" width="200" height="70" >
 
   ⠀   ⠀ ⠀⠀ $\color{grey}{\text{︶︶︶︶︶︶︶︶︶}}$
 <br>
